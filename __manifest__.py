@@ -21,8 +21,8 @@ provides a lightweight replacement:
 * Multi-company: every record is isolated per company
 * Access rights: two levels, Documents User and Documents Manager
 """,
-    'author': 'Odoo Community Extension',
-    'website': 'https://www.odoo.com',
+    'author': 'wangwhai-wh',
+    'website': 'https://github.com/wangwhai-wh/odoo-documents-community',
     'license': 'LGPL-3',
     'depends': ['base', 'web'],
     'data': [
