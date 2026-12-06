@@ -1,0 +1,501 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* documents_community
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20261205\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-06 07:00+0000\n"
+"PO-Revision-Date: 2026-12-06 07:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Chinese (Simplified) <i18n-zh@odoo.com>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: documents_community
+#. odoo-python
+#: code:addons/documents_community/models/documents_document.py:0
+msgid "Preview truncated, download the file to read the rest."
+msgstr "预览已截断，完整内容请下载后查看。"
+
+#. module: documents_community
+#. odoo-python
+#: code:addons/documents_community/models/documents_document.py:0
+msgid "This document has no file uploaded yet."
+msgstr "该文档还没有上传文件。"
+
+#. module: documents_community
+#. odoo-python
+#: code:addons/documents_community/models/documents_document.py:0
+msgid "This file type cannot be previewed here. Download it to open locally."
+msgstr "该文件类型不支持在线预览，请下载后在本地打开。"
+
+#. module: documents_community
+#. odoo-python
+#: code:addons/documents_community/models/documents_folder.py:0
+msgid ""
+"A folder cannot be set as its own parent or as the parent of one of its "
+"subfolders."
+msgstr "文件夹不能将自身或子文件夹设置为上级文件夹。"
+
+#. module: documents_community
+#: model:ir.actions.act_window,name:documents_community.action_documents_document
+#: model:ir.model,name:documents_community.model_documents_document
+#: model:ir.model.fields,field_description:documents_community.field_documents_folder__document_ids
+#: model:ir.model.fields,field_description:documents_community.field_documents_tag__document_ids
+#: model:ir.ui.menu,name:documents_community.menu_documents_document
+#: model:ir.ui.menu,name:documents_community.menu_documents_root
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_form
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_kanban
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_list
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_search
+msgid "Documents"
+msgstr "文档"
+
+#. module: documents_community
+#: model:ir.actions.act_window,name:documents_community.action_documents_document_my
+msgid "My Documents"
+msgstr "我的文档"
+
+#. module: documents_community
+#: model:ir.actions.act_window,name:documents_community.action_documents_folder
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__folder_id
+#: model:ir.ui.menu,name:documents_community.menu_documents_folder
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_search
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_folder_form
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_folder_list
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_folder_search
+msgid "Folder"
+msgstr "文件夹"
+
+#. module: documents_community
+#: model:ir.actions.act_window,name:documents_community.action_documents_tag
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__tag_ids
+#: model:ir.ui.menu,name:documents_community.menu_documents_tag
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_tag_form
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_tag_list
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_tag_search
+msgid "Tags"
+msgstr "标签"
+
+#. module: documents_community
+#: model:ir.model,name:documents_community.model_documents_folder
+msgid "Document Folder"
+msgstr "文档文件夹"
+
+#. module: documents_community
+#: model:ir.model,name:documents_community.model_documents_tag
+msgid "Document Tag"
+msgstr "文档标签"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__active
+#: model:ir.model.fields,field_description:documents_community.field_documents_folder__active
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_folder_search
+msgid "Active"
+msgstr "启用"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__company_id
+#: model:ir.model.fields,field_description:documents_community.field_documents_folder__company_id
+msgid "Company"
+msgstr "公司"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__create_date
+#: model:ir.model.fields,field_description:documents_community.field_documents_folder__create_date
+#: model:ir.model.fields,field_description:documents_community.field_documents_tag__create_date
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_search
+msgid "Created on"
+msgstr "创建日期"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__create_uid
+#: model:ir.model.fields,field_description:documents_community.field_documents_folder__create_uid
+#: model:ir.model.fields,field_description:documents_community.field_documents_tag__create_uid
+msgid "Created by"
+msgstr "创建人"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__datas
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_form
+msgid "File"
+msgstr "文件"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__description
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_form
+msgid "Notes"
+msgstr "备注"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__display_name
+#: model:ir.model.fields,field_description:documents_community.field_documents_folder__display_name
+#: model:ir.model.fields,field_description:documents_community.field_documents_tag__display_name
+msgid "Display Name"
+msgstr "显示名称"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__file_size
+msgid "Size (KB)"
+msgstr "大小 (KB)"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__filename
+msgid "File Name"
+msgstr "文件名"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__id
+#: model:ir.model.fields,field_description:documents_community.field_documents_folder__id
+#: model:ir.model.fields,field_description:documents_community.field_documents_tag__id
+msgid "ID"
+msgstr "ID"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__is_image
+msgid "Is Image"
+msgstr "是图片"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__is_pdf
+msgid "Is PDF"
+msgstr "是 PDF"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__mimetype
+msgid "MIME Type"
+msgstr "MIME 类型"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__name
+msgid "Document Name"
+msgstr "文档名称"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__owner_id
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_search
+msgid "Uploaded by"
+msgstr "上传人"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__partner_id
+msgid "Contact"
+msgstr "关联联系人"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__preview_html
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_form
+msgid "Content"
+msgstr "内容"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__preview_type
+msgid "Preview Type"
+msgstr "预览类型"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__preview_url
+msgid "Preview URL"
+msgstr "预览地址"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__write_date
+#: model:ir.model.fields,field_description:documents_community.field_documents_folder__write_date
+#: model:ir.model.fields,field_description:documents_community.field_documents_tag__write_date
+msgid "Last Updated on"
+msgstr "最后更新时间"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_document__write_uid
+#: model:ir.model.fields,field_description:documents_community.field_documents_folder__write_uid
+#: model:ir.model.fields,field_description:documents_community.field_documents_tag__write_uid
+msgid "Last Updated by"
+msgstr "最后更新人"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_folder__child_ids
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_folder_form
+msgid "Subfolders"
+msgstr "子文件夹"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_folder__complete_name
+msgid "Full Path"
+msgstr "完整路径"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_folder__description
+#: model:ir.model.fields,field_description:documents_community.field_documents_tag__description
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_folder_form
+msgid "Description"
+msgstr "说明"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_folder__document_count
+msgid "Documents Count"
+msgstr "文档数量"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_folder__name
+msgid "Folder Name"
+msgstr "文件夹名称"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_folder__parent_id
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_folder_search
+msgid "Parent Folder"
+msgstr "上级文件夹"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_folder__parent_path
+msgid "Parent Path"
+msgstr "父级路径"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_folder__sequence
+#: model:ir.model.fields,field_description:documents_community.field_documents_tag__sequence
+msgid "Sequence"
+msgstr "顺序"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_tag__color
+msgid "Color Index"
+msgstr "颜色索引"
+
+#. module: documents_community
+#: model:ir.model.fields,field_description:documents_community.field_documents_tag__name
+msgid "Tag Name"
+msgstr "标签名称"
+
+#. module: documents_community
+#: model:ir.model.fields.selection,name:documents_community.selection__documents_document__preview_type__audio
+msgid "Audio"
+msgstr "音频"
+
+#. module: documents_community
+#: model:ir.model.fields.selection,name:documents_community.selection__documents_document__preview_type__image
+msgid "Image"
+msgstr "图片"
+
+#. module: documents_community
+#: model:ir.model.fields.selection,name:documents_community.selection__documents_document__preview_type__other
+msgid "Other"
+msgstr "其他"
+
+#. module: documents_community
+#: model:ir.model.fields.selection,name:documents_community.selection__documents_document__preview_type__text
+msgid "Text"
+msgstr "文本"
+
+#. module: documents_community
+#: model:ir.model.fields.selection,name:documents_community.selection__documents_document__preview_type__video
+msgid "Video"
+msgstr "视频"
+
+#. module: documents_community
+#: model:ir.module.category,description:documents_community.module_category_documents
+msgid "Access rights for documents, folders and tags"
+msgstr "文档、文件夹与标签的访问权限"
+
+#. module: documents_community
+#: model:ir.module.category,name:documents_community.module_category_documents
+#: model:res.groups.privilege,name:documents_community.privilege_documents
+msgid "Documents Management"
+msgstr "文档管理"
+
+#. module: documents_community
+#: model:ir.module.module,description:base.module_documents_community
+msgid ""
+"\n"
+"Documents (Community)\n"
+"=====================\n"
+"\n"
+"Odoo Community does not ship the enterprise Documents app. This module\n"
+"provides a lightweight replacement:\n"
+"\n"
+"* Folder tree: multi-level parent/child folders with computed complete name\n"
+"  and document counters\n"
+"* Documents: upload any file, track size, type, uploader, contact and notes\n"
+"* Tags: multi-tag classification with color index\n"
+"* Content preview: images, PDF (embedded viewer), text and media files are\n"
+"  shown directly in the form view through /documents/content/<id>\n"
+"* Multi-company: every record is isolated per company\n"
+"* Access rights: two levels, Documents User and Documents Manager\n"
+msgstr ""
+
+#. module: documents_community
+#: model:ir.module.module,description:base.module_documents_community
+msgid ""
+"\n"
+"Documents (Community)\n"
+"=====================\n"
+"\n"
+"Odoo Community does not ship the enterprise Documents app. This module\n"
+"provides a lightweight replacement:\n"
+"\n"
+"* Folder tree: multi-level parent/child folders with computed complete name\n"
+"  and document counters\n"
+"* Documents: upload any file, track size, type, uploader, contact and notes\n"
+"* Tags: multi-tag classification with color index\n"
+"* Multi-company: every record is isolated per company\n"
+"* Access rights: two levels, Documents User and Documents Manager\n"
+msgstr ""
+"\n"
+"文档管理（社区版）\n"
+"==================\n"
+"\n"
+"Odoo 社区版不包含企业版的 Documents 应用，本模块提供一套轻量替代方案：\n"
+"\n"
+"* 文件夹树：多级父子文件夹，自动计算完整路径与文档数量\n"
+"* 文档：上传任意文件，记录大小、类型、上传人、关联联系人与备注\n"
+"* 标签：多标签分类，支持颜色索引\n"
+"* 多公司：所有记录按公司隔离\n"
+"* 权限：分为“文档用户”和“文档管理员”两级\n"
+
+#. module: documents_community
+#: model:ir.module.module,shortdesc:base.module_documents_community
+msgid "Documents (Community)"
+msgstr "文档管理（社区版）"
+
+#. module: documents_community
+#: model:ir.module.module,summary:base.module_documents_community
+msgid ""
+"Folder-based document center: categories, tags, attachment storage and quick"
+" search"
+msgstr "按文件夹归档的文档中心：分类、标签、附件存储与快速检索"
+
+#. module: documents_community
+#: model:ir.ui.menu,name:documents_community.menu_documents_config
+msgid "Configuration"
+msgstr "配置"
+
+#. module: documents_community
+#: model:ir.ui.menu,name:documents_community.menu_documents_document_my
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_search
+msgid "Uploaded by me"
+msgstr "我上传的"
+
+#. module: documents_community
+#: model:res.groups,comment:documents_community.group_documents_manager
+msgid "Can delete documents and manage folders and tags"
+msgstr "可以删除文档、维护文件夹与标签"
+
+#. module: documents_community
+#: model:res.groups,comment:documents_community.group_documents_user
+msgid "Can browse, upload and modify the documents they uploaded"
+msgstr "可以浏览、上传与修改自己上传的文档"
+
+#. module: documents_community
+#: model:res.groups,name:documents_community.group_documents_manager
+msgid "Manager"
+msgstr "管理员"
+
+#. module: documents_community
+#: model:res.groups,name:documents_community.group_documents_user
+msgid "User"
+msgstr "用户"
+
+#. module: documents_community
+#: model:res.groups.privilege,placeholder:documents_community.privilege_documents
+msgid "No"
+msgstr "否"
+
+#. module: documents_community
+#: model_terms:ir.actions.act_window,help:documents_community.action_documents_document
+msgid "Pick a folder, upload the file, then search by tag, uploader or date."
+msgstr "选择文件夹并上传文件，支持按标签、上传人和日期检索。"
+
+#. module: documents_community
+#: model_terms:ir.actions.act_window,help:documents_community.action_documents_document
+msgid "Upload your first document"
+msgstr "上传第一份文档"
+
+#. module: documents_community
+#: model_terms:ir.actions.act_window,help:documents_community.action_documents_folder
+msgid ""
+"Build a folder tree by department or activity, then pick the right folder "
+"when archiving documents."
+msgstr "按部门或业务类型建立文件夹树，文档归档时选择对应文件夹即可。"
+
+#. module: documents_community
+#: model_terms:ir.actions.act_window,help:documents_community.action_documents_folder
+msgid "Create your first folder"
+msgstr "创建第一个文件夹"
+
+#. module: documents_community
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_form
+msgid "Document Title"
+msgstr "文档标题"
+
+#. module: documents_community
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_form
+msgid "Download"
+msgstr "下载"
+
+#. module: documents_community
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_form
+msgid ""
+"Download the file and open it with the default application of your computer."
+msgstr "下载文件后，用本机的默认程序（如 PDF 阅读器、Word）打开。"
+
+#. module: documents_community
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_form
+msgid "Open in New Tab"
+msgstr "在新窗口中打开"
+
+#. module: documents_community
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_form
+msgid "Open in System Viewer"
+msgstr "用系统阅读器打开"
+
+#. module: documents_community
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_form
+msgid "Tip: download the PDF and open it in your system viewer to preview it."
+msgstr "提示：PDF 可在此下载后用系统阅读器查看预览。"
+
+#. module: documents_community
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_form
+msgid "Upload a file to see its content here."
+msgstr "上传文件后，将在此显示文件内容。"
+
+#. module: documents_community
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_form
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_search
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_folder_search
+msgid "Archived"
+msgstr "已归档"
+
+#. module: documents_community
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_list
+msgid "Total Size (KB)"
+msgstr "合计大小 (KB)"
+
+#. module: documents_community
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_search
+msgid "Images"
+msgstr "图片"
+
+#. module: documents_community
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_document_search
+msgid "PDF"
+msgstr "PDF"
+
+#. module: documents_community
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_folder_form
+msgid "Purpose of the folder, retention period, ..."
+msgstr "文件夹用途、保留期限等"
+
+#. module: documents_community
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_folder_form
+msgid "View Documents"
+msgstr "查看文档"
+
+#. module: documents_community
+#: model_terms:ir.ui.view,arch_db:documents_community.view_documents_folder_form
+msgid "e.g. Finance"
+msgstr "例如：财务部"

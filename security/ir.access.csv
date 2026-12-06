@@ -1,0 +1,10 @@
+id,name,model_id,group_id/id,operation,domain
+access_documents_folder_user,documents.folder user,documents.folder,documents_community.group_documents_user,r,
+access_documents_folder_manager,documents.folder manager,documents.folder,documents_community.group_documents_manager,crud,
+access_documents_tag_user,documents.tag user,documents.tag,documents_community.group_documents_user,r,
+access_documents_tag_manager,documents.tag manager,documents.tag,documents_community.group_documents_manager,crud,
+access_documents_document_user,documents.document user,documents.document,documents_community.group_documents_user,cru,
+access_documents_document_manager,documents.document manager,documents.document,documents_community.group_documents_manager,crud,
+rule_documents_folder_company,documents.folder multi-company,documents.folder,,crud,"[('company_id', 'in', company_ids)]"
+rule_documents_document_company,documents.document multi-company,documents.document,,crud,"[('company_id', 'in', company_ids)]"
+rule_documents_document_owner,documents.document own only,documents.document,documents_community.group_documents_user,u,"[('owner_id', '=', user.id)]"

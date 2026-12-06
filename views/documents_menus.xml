@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem id="menu_documents_root"
+              name="Documents"
+              sequence="60"
+              web_icon="documents_community,static/description/icon.png"
+              groups="documents_community.group_documents_user"/>
+
+    <menuitem id="menu_documents_document"
+              name="Documents"
+              parent="menu_documents_root"
+              action="action_documents_document"
+              sequence="10"/>
+
+    <menuitem id="menu_documents_document_my"
+              name="Uploaded by me"
+              parent="menu_documents_root"
+              action="action_documents_document_my"
+              sequence="20"/>
+
+    <menuitem id="menu_documents_folder"
+              name="Folder"
+              parent="menu_documents_root"
+              action="action_documents_folder"
+              sequence="30"/>
+
+    <menuitem id="menu_documents_config"
+              name="Configuration"
+              parent="menu_documents_root"
+              sequence="90"
+              groups="documents_community.group_documents_manager"/>
+
+    <menuitem id="menu_documents_tag"
+              name="Tags"
+              parent="menu_documents_config"
+              action="action_documents_tag"
+              sequence="10"/>
+
+</odoo>
