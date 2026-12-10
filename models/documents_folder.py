@@ -23,6 +23,10 @@ class DocumentsFolder(models.Model):
     document_ids = fields.One2many('documents.document', 'folder_id', string='Documents')
     document_count = fields.Integer(
         string='Documents Count', compute='_compute_document_count')
+    total_document_count = fields.Integer(
+        string='Documents (incl. subfolders)', compute='_compute_total_document_count',
+        help='Number of documents stored in this folder and in all its subfolders. '
+             'A parent folder holding only subfolders used to report 0 documents.')
     company_id = fields.Many2one(
         'res.company', string='Company', required=True, index=True,
         default=lambda self: self.env.company)
@@ -40,6 +44,18 @@ class DocumentsFolder(models.Model):
     def _compute_document_count(self):
         for folder in self:
             folder.document_count = len(folder.document_ids)
+
+    @api.depends('document_ids', 'child_ids')
+    def _compute_total_document_count(self):
+        Folder = self.env['documents.folder']
+        for folder in self:
+            if folder.id:
+                subtree = Folder.search([('parent_path', '=like', folder.parent_path + '%')])
+            else:
+                subtree = folder
+            folder.total_document_count = self.env['documents.document'].search_count([
+                ('folder_id', 'in', subtree.ids),
+            ]) if subtree else 0
 
     @api.constrains('parent_id')
     def _check_parent_id(self):

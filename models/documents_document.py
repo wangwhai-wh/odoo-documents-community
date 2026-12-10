@@ -66,26 +66,36 @@ class DocumentsDocument(models.Model):
     @api.depends('datas', 'filename')
     def _compute_file_info(self):
         for document in self:
-            size = 0
-            if document.datas:
-                try:
-                    data = document.datas
-                    # Odoo 20 returns a BinaryValue / BinaryValueAttachment buffer
-                    # that exposes the payload length through ``size``; plain bytes
-                    # and legacy base64 text are still handled as a fallback.
-                    if hasattr(data, 'size'):
-                        size = data.size
-                    elif isinstance(data, (bytes, bytearray)):
-                        size = len(data)
-                    else:
-                        size = len(base64.b64decode(data))
-                except (binascii.Error, ValueError, TypeError):
-                    size = 0
-            mimetype = mimetypes.guess_type(document.filename or '')[0] or 'application/octet-stream'
-            document.file_size = round(size / 1024.0, 2)
+            content = document._raw_content()
+            mimetype = mimetypes.guess_type(document.filename or '')[0]
+            if not mimetype or mimetype == 'application/octet-stream':
+                # Scanners and ERP exports often produce files without an extension,
+                # guessing from the name alone then hides the preview entirely.
+                mimetype = document._sniff_mimetype(content) or mimetype or 'application/octet-stream'
+            document.file_size = round(len(content) / 1024.0, 2)
             document.mimetype = mimetype
             document.is_image = mimetype.startswith('image/')
             document.is_pdf = mimetype == 'application/pdf'
+
+    @api.model
+    def _sniff_mimetype(self, content):
+        """Guess the type from the first bytes when the file name has no usable suffix."""
+        head = (content or b'')[:2048]
+        if head.startswith(b'%PDF'):
+            return 'application/pdf'
+        if head.startswith(b'\x89PNG\r\n\x1a\n'):
+            return 'image/png'
+        if head.startswith(b'\xff\xd8\xff'):
+            return 'image/jpeg'
+        if head.startswith(b'GIF8'):
+            return 'image/gif'
+        if head.startswith(b'RIFF') and head[8:12] == b'WEBP':
+            return 'image/webp'
+        if head.startswith(b'PK\x03\x04'):
+            return 'application/zip'
+        if head and not any(byte < 9 or 13 < byte < 32 for byte in head[:512]):
+            return 'text/plain'
+        return ''
 
     @api.onchange('datas', 'filename')
     def _onchange_datas(self):

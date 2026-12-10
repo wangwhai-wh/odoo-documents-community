@@ -25,7 +25,10 @@
                             </t>
                             <div class="flex-grow-1">
                                 <field name="name" class="fw-bold"/>
-                                <field name="folder_id" class="text-muted"/>
+                                <div class="text-muted small" t-if="record.folder_id.raw_value">
+                                    <i class="fa fa-folder-o me-1"/>
+                                    <field name="folder_id"/>
+                                </div>
                                 <field name="tag_ids" widget="many2many_tags"/>
                             </div>
                         </div>
