@@ -2,7 +2,7 @@
 # Part of Odoo Community Extension. See LICENSE file for full copyright and licensing details.
 {
     'name': 'Documents (Community)',
-    'version': '20.0.1.3.0',
+    'version': '20.0.1.3.1',
     'category': 'Productivity/Documents',
     'summary': 'Folder-based document center: categories, tags, attachment storage and quick search',
     'description': """
